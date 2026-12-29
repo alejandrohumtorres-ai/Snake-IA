@@ -1,0 +1,112 @@
+🐍 Snake IA
+
+Snake IA es una inteligencia artificial experimental con memoria, personalidad adaptable y un motor de conversación desarrollado en Python.
+
+🧠 ¿Qué contiene?
+
+Motor de inteligencia
+
+- Motor de conversación en Python.
+- Procesamiento de mensajes.
+- Sistema de conocimientos.
+- Reconocimiento de entidades.
+- Sistema de razonamiento basado en reglas.
+
+Memoria y aprendizaje
+
+- Memoria persistente.
+- Registro de experiencias.
+- Historial de conversaciones.
+- Adaptación del comportamiento.
+- Personalidad configurable.
+
+Personalidad
+
+Snake IA cuenta con cinco características principales:
+
+- Curiosidad.
+- Humor.
+- Creatividad.
+- Independencia.
+- Formalidad.
+
+Aplicación Android
+
+- Interfaz de chat.
+- Conversaciones nuevas.
+- Historial de chats.
+- Configuración personalizada.
+- Tema claro y oscuro.
+- Navegación web.
+- Motor Python integrado mediante Pyodide.
+
+📲 Mini tutorial
+
+1. Instalación
+
+1. Descargá el APK de Snake IA.
+2. Instalalo en tu dispositivo Android.
+3. Abrí la aplicación.
+4. Esperá a que cargue el motor.
+
+2. Primera conversación
+
+1. Escribí un mensaje en el cuadro de texto.
+2. Tocá el botón de enviar.
+3. Esperá la respuesta de Snake IA.
+4. Seguí conversando normalmente.
+
+3. Personalizar la personalidad
+
+1. Entrá en Configuración ⚙️.
+2. Buscá la sección Personalidad.
+3. Modificá los rasgos disponibles.
+4. Guardá los cambios.
+
+4. Utilizar la memoria
+
+- Activá o desactivá los recuerdos desde Configuración.
+- Consultá los recuerdos almacenados.
+- Podés borrar la memoria cuando quieras.
+
+5. Historial
+
+Usá el menú de historial para recuperar conversaciones anteriores o iniciar una nueva.
+
+6. Internet
+
+Activá la búsqueda web desde Configuración para permitir que Snake IA consulte información de páginas externas.
+
+⚙️ Tecnología utilizada
+
+- Python.
+- JavaScript.
+- HTML.
+- CSS.
+- Pyodide.
+- JSON.
+- Android.
+
+🔬 Estado del proyecto
+
+Versión experimental 0.1
+
+La aplicación está funcionando y continúa en desarrollo.
+
+El aprendizaje adaptativo modifica el comportamiento y la personalidad. No implica entrenamiento automático de una red neuronal.
+
+🎯 Objetivo
+
+Desarrollar una inteligencia artificial experimental cada vez más completa, con mejores capacidades de conversación, memoria, adaptación y personalización.
+
+🐍 Snake IA
+
+Una inteligencia artificial experimental en constante evolución.
+
+Gracias por visitar el proyecto.
+
+
+
+
+
+
